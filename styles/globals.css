@@ -1,0 +1,13 @@
+/* styles/globals.css */
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* Estilos adicionales para Notus */
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+.max-h-90vh {
+  max-height: 90vh;
+}
